@@ -1,0 +1,17 @@
+[project]
+name = "adhd-rt-clustering-code"
+version = "0.1.0"
+description = "Context-conditioned adjacent slow-response scoring for behavioral experiments"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.3.5", "scipy==1.17.0"]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.3"]
+
+[tool.setuptools]
+py-modules = ["analysis"]
+package-dir = {"" = "src"}
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
